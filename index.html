@@ -71,7 +71,7 @@
     .project-link { font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent); text-decoration: none; letter-spacing: 0.06em; display: inline-flex; align-items: center; gap: 0.4rem; transition: gap 0.2s; }
     .project-link:hover { gap: 0.8rem; }
     #skills { background: var(--surface); }
-    .skills-layout { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+    .skills-layout { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem 2.5rem; }
     .skill-group-title { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin-bottom: 1rem; padding-bottom: 0.5rem; border-bottom: 1px solid var(--border); }
     .skill-list { list-style: none; }
     .skill-list li { font-size: 0.88rem; color: var(--muted); padding: 0.35rem 0; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 0.5rem; }
@@ -524,20 +524,40 @@
     <div class="section-header"><span class="section-tag">04 / Skills</span><h2 class="section-title">Technology Stack</h2><div class="section-line"></div></div>
     <div class="skills-layout">
       <div class="skill-group">
-        <div class="skill-group-title">Languages & Modeling</div>
-        <ul class="skill-list"><li>Python</li><li>SQL</li><li>R</li><li>scikit-learn</li><li>Random Forest / Tree Ensemble</li><li>ARIMA with exponential smoothing</li><li>Feature engineering & validation</li></ul>
+        <div class="skill-group-title">LLMs & Inference</div>
+        <ul class="skill-list"><li>vLLM (continuous batching, AWQ / FP8)</li><li>Ollama</li><li>Qwen3 · Qwen3-VL 32B</li><li>Llama 3.x · Mistral · LLaVA</li><li>Hugging Face Transformers</li><li>GPT-4.1 agents (Copilot)</li><li>RAG &amp; structured extraction</li><li>Prompt engineering</li></ul>
       </div>
       <div class="skill-group">
-        <div class="skill-group-title">NLP & LLM / AI</div>
-        <ul class="skill-list"><li>LLaMA (Ollama local inference)</li><li>LLaVA multimodal models</li><li>vLLM continuous batching</li><li>GPT-4.1 (Copilot AI Agent)</li><li>spaCy · NLTK · KeyBERT</li><li>LDA topic modeling</li><li>RAG architectures</li><li>Prompt engineering</li><li>Microsoft Presidio (PII)</li></ul>
+        <div class="skill-group-title">Document AI</div>
+        <ul class="skill-list"><li>PaddleOCR-VL</li><li>NVIDIA Nemotron Parse</li><li>DocLayout-YOLO layout detection</li><li>olmOCR-2 · Tesseract</li><li>Multi-model routed pipelines</li><li>Evidence-linked extraction</li><li>Microsoft Presidio (PII)</li></ul>
       </div>
       <div class="skill-group">
-        <div class="skill-group-title">Vector Search & Data</div>
-        <ul class="skill-list"><li>FAISS vector indexing</li><li>MiniLM / BERT embeddings</li><li>Sentence-Transformers</li><li>pandas / numpy / pyarrow</li><li>Parquet / batch pipelines</li><li>Oracle (cx_Oracle)</li><li>TF-IDF / hybrid retrieval</li></ul>
+        <div class="skill-group-title">Model Evaluation</div>
+        <ul class="skill-list"><li>Frozen-protocol benchmarks</li><li>Paired bootstrap · McNemar · Holm</li><li>Pre-registered held-out tests</li><li>LLM-as-judge with Wilson intervals</li><li>Calibration (ECE)</li><li>Leakage audits</li></ul>
       </div>
       <div class="skill-group">
-        <div class="skill-group-title">Infrastructure & Cloud</div>
-        <ul class="skill-list"><li>Azure App Service (live)</li><li>Azure Blob Storage</li><li>Linux analytics servers</li><li>NVIDIA L4 GPU / CUDA</li><li>GPU profiling &amp; benchmarking</li><li>GitHub Actions</li><li>Streamlit dashboards</li><li>Box API</li><li>Cron scheduling</li><li>KNIME → Python migration</li></ul>
+        <div class="skill-group-title">GPU Performance</div>
+        <ul class="skill-list"><li>NVIDIA L4 · RTX 5090 · CUDA</li><li>Concurrency sweeps</li><li>Throughput &amp; KV-cache characterization</li><li>GPU profiling</li><li>SLO projection</li><li>Single-GPU capacity recovery</li></ul>
+      </div>
+      <div class="skill-group">
+        <div class="skill-group-title">Machine Learning &amp; Statistics</div>
+        <ul class="skill-list"><li>scikit-learn</li><li>Gradient boosting (HistGradientBoosting)</li><li>Survival &amp; hazard models</li><li>Random Forest · ARIMA</li><li>Time series &amp; causal inference</li><li>Feature engineering &amp; validation</li></ul>
+      </div>
+      <div class="skill-group">
+        <div class="skill-group-title">Retrieval &amp; NLP</div>
+        <ul class="skill-list"><li>FAISS (to 5.19M vectors)</li><li>bge · MiniLM embeddings</li><li>Hybrid keyword + embedding search</li><li>spaCy · NLTK · KeyBERT</li><li>LDA topic modeling · TF-IDF</li></ul>
+      </div>
+      <div class="skill-group">
+        <div class="skill-group-title">Data Engineering</div>
+        <ul class="skill-list"><li>Python · SQL · R · Bash</li><li>Oracle (python-oracledb)</li><li>pandas · Parquet / pyarrow</li><li>Incremental ETL (change detection, MERGE)</li><li>FastAPI</li><li>Box API · Apache Tika</li></ul>
+      </div>
+      <div class="skill-group">
+        <div class="skill-group-title">Cloud &amp; Operations</div>
+        <ul class="skill-list"><li>Azure App Service (live)</li><li>Azure Blob Storage</li><li>Linux servers · cron</li><li>GitHub Actions</li><li>Streamlit · Plotly</li><li>Prometheus + Grafana</li><li>Pipeline monitoring &amp; alerting</li></ul>
+      </div>
+      <div class="skill-group">
+        <div class="skill-group-title">Agentic AI</div>
+        <ul class="skill-list"><li>Claude Code multi-agent systems</li><li>Autonomous job queue &amp; GPU scheduler</li><li>Model routing: cloud + local</li><li>Hooks, scoped permissions, agent memory</li><li>Bandit · Semgrep security checks</li></ul>
       </div>
     </div>
   </section>
